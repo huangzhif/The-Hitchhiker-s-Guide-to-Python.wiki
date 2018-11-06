@@ -2,7 +2,7 @@
 
 ### 编写高质量的代码
 * [代码风格](https://github.com/huangzhif/The-Hitchhiker-s-Guide-to-Python/wiki/python-%E7%BC%96%E7%A8%8B%E4%B9%8B%E7%BE%8E)
-* [组织好项目的结构]()
+* [组织好项目的结构](https://github.com/huangzhif/The-Hitchhiker-s-Guide-to-Python/wiki/%E7%BB%84%E7%BB%87%E5%A5%BD%E9%A1%B9%E7%9B%AE%E7%9A%84%E7%BB%93%E6%9E%84)
 * [测试代码]()
 * [文档]
 * [日志]
