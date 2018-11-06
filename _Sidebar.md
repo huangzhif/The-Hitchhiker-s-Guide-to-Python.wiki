@@ -1,7 +1,7 @@
 ## 编程之美
 
 ### 编写高质量的代码
-* [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+* [Install Kingfisher](https://github.com/huangzhif/The-Hitchhiker-s-Guide-to-Python/wiki/python-%E7%BC%96%E7%A8%8B%E4%B9%8B%E7%BE%8E)
 * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 * [API Reference](http://onevcat.github.io/Kingfisher/)
 
